@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taco Shop</title>
+    <style>
+         img{
+            margin-left: 41px;
+         }
+         .paragraph{
+            margin-left: 41px;
+         }
+         table,td,th{
+            border: 1px solid black;
+            
+         }
+         th{
+            padding-left: 10px;
+            padding-right: 10px;
+         }
+         table{
+            height: 220px;
+            width: 70%;
+         }
+         td{
+            text-align: center;
+         }
+         tfoot td{
+            text-align: start;
+         }
+         
+    </style>
+</head>
+<body>
+    <h1>Welcome to Little Taco Shop</h1>
+    <ul>
+        <li><a href="#About">About TLs</a></li>
+        <li><a href="#Menu">Our Menu</a></li>
+        <li><a href="store.html">Store Hour</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+    </ul>
+    <div class="img">
+        <img src="https://spiffy-salmiakki-9dd19f.netlify.app/images/taco.jpg" alt="Tacos And a Drink">
+    <p class="paragraph">Tacos And a Drink</p>
+
+    </div>
+    <hr>
+    <div id="About">
+        <h1>About Lts</h1>
+        <p>Lts was found in 2022 .Our shop was built from a <b>love of tacos</b>🌮🌮🌮.We hope our shop adds a unique and interesting place to our little town</p>
+        <h3>Taco Trivia</h3>
+         <details>
+         <summary>When did tacos first appear in the US?</summary>
+         <p>1905  <a href="https://en.wikipedia.org/wiki/Taco"><i>source</i></a></p>
+         </details>
+    </div>
+    <hr>
+    <h1 id="Menu">Our Menu</h1>
+    <table>
+        <thead>
+            <tr> 
+                <td colspan="3">Our Tacos</td>
+            </tr>
+            <tr>
+                <th>Tacos</th>
+                <th>Qty</th>
+                <th>Price</th>
+            </tr>
+            
+        </thead>
+        <tbody>
+            <tr>
+                <th rowspan="3">Crunchy</th>
+                <td>1</td>
+                <td>1.5$</td>
+
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>2.5$</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>3.35$</td>
+            </tr>
+            <tr>
+                <th rowspan="3">Soft</th>
+                <td>1</td>
+                <td>2.00$</td>
+                
+            </tr>
+            <tr>
+                 <td>2</td>
+                 <td>3.5$</td>
+            </tr>
+            <tr>
+                 <td>3</td>
+                 <td>4.35$</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr><td colspan="3" >Chips & Salsa $2</td></tr>
+        </tfoot>
+    </table>
+    <br><br>
+    <a href="#" style="font-size: medium;">Back to top</a>
+    <hr>
+    <p>&copy; The Little Taco Shop</p>
+
+
+
+</body>
+</html>
